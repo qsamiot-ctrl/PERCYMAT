@@ -3,16 +3,28 @@
 # Gère les dépendances et les fonctions "pures" indépendantes de Shiny
 # ==============================================================================
 
-packages_requis <- c(
-  "shiny", "pROC", "shinythemes", "glmnet", "DT", 
-  "ggplot2", "stats", "arm", "rmarkdown", "dplyr",
-  "gridExtra", "PRROC", "readxl", "tools", "scales",
-  "umap", "pheatmap", "cluster", "dbscan", "isotree",
-  "tidyr", "caret" 
-)
-for (pkg in packages_requis) {
-  suppressPackageStartupMessages(library(pkg, character.only = TRUE))
-}
+library(shiny)
+library(pROC)
+library(shinythemes)
+library(glmnet)
+library(DT)
+library(ggplot2)
+library(stats)
+library(arm)
+library(rmarkdown)
+library(dplyr)
+library(gridExtra)
+library(PRROC)
+library(readxl)
+library(tools)
+library(scales)
+library(umap)
+library(pheatmap)
+library(cluster)
+library(dbscan)
+library(isotree)
+library(tidyr)
+library(caret)
 
 # Fonction pure pour la lecture des données
 read_data_file <- function(datapath, filename) {
